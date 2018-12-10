@@ -1,0 +1,15 @@
+完整版：<resources>
+            <resource>
+                <directory>src/main/resources</directory>
+            </resource>
+            <resource>
+                <directory>src/main/java</directory>
+                <includes>
+                    <include>**/*.xml</include>
+                </includes>
+            </resource>
+        </resources>
+特别注意<resource>
+                <directory>src/main/resources</directory>
+            </resource>
+这两行代码才是将resorce目录设置成源码目录的关键代码
